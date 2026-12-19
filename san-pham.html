@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm - HASAKI</title>
+  <meta name="description" content="Danh mục sản phẩm chính hãng tại HASAKI: Mỹ phẩm, Chăm sóc da, Mẹ và bé cùng Giỏ hàng và Thanh toán trực tuyến.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('co-js');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/icons/logo.png" alt="HASAKI - về trang chủ" width="120" height="40">
+      </a>
+
+      <button class="nut-menu" type="button" aria-expanded="false" aria-controls="menu-chinh">
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="an-chu">Mở menu</span>
+      </button>
+
+      <nav class="menu" id="menu-chinh" aria-label="Menu chính">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="black-friday.html">Black Friday</a></li>
+          <li><a href="san-pham.html" aria-current="page">Sản phẩm</a></li>
+          <li><a href="service.html">Dịch vụ</a></li>
+          <li><a href="chinh-sach.html">Chính sách</a></li>
+          <li class="menu-cta"><a href="account.html">Tài khoản</a></li>
+        </ul>
+      </nav>
+
+      <form class="tim-kiem-form" role="search" aria-label="Tìm kiếm">
+        <label for="tim-kiem-sp" class="an-chu">Tìm kiếm sản phẩm</label>
+        <input id="tim-kiem-sp" type="search" placeholder="Tìm kiếm...">
+        <button type="submit" class="nut-tim" aria-label="Tìm kiếm">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <div class="lop-phu" hidden></div>
+
+    <div class="container">
+      <section class="banner-section" aria-labelledby="heading-san-pham">
+        <h1 id="heading-san-pham" class="an-chu">Danh mục sản phẩm chính hãng HASAKI</h1>
+        <div class="banner-box">
+          <img src="images/hero-hasaki.jpg" alt="Các dòng mỹ phẩm, chăm sóc da và mẹ và bé tại HASAKI" width="1200" height="600">
+          <div class="banner-overlay-text">
+            <p>Sản phẩm chính hãng — Mỹ phẩm, Chăm sóc da &amp; Mẹ và bé</p>
+            <a href="#gio-hang" class="btn">Xem giỏ hàng</a>
+          </div>
+        </div>
+      </section>
+
+      <nav class="thanh-nhanh-sp" aria-label="Chuyển nhanh danh mục sản phẩm">
+        <a href="#my-pham" class="btn btn-outline nut-xem-them">Mỹ phẩm</a>
+        <a href="#cham-soc-da" class="btn btn-outline nut-xem-them">Chăm sóc da</a>
+        <a href="#me-va-be" class="btn btn-outline nut-xem-them">Mẹ và bé</a>
+        <a href="#gio-hang" class="btn btn-outline nut-xem-them">Giỏ hàng</a>
+        <a href="#thanh-toan" class="btn btn-outline nut-xem-them">Thanh toán</a>
+      </nav>
+
+      <section id="my-pham" class="mon-noi-bat" aria-labelledby="heading-my-pham">
+        <h2 id="heading-my-pham" class="tieu-de-gach"><span>Mỹ phẩm</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/kem-chong-nang.jpg" alt="Kem lót trang điểm kiềm dầu" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Kem lót kiềm dầu mịn da</h3>
+                <p class="mo-ta-sp">Che phủ lỗ chân lông nhẹ nhàng, giữ lớp nền bền màu suốt ngày dài.</p>
+                <p class="gia">230.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Kem lót kiềm dầu mịn da" data-gia="230000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/serum-cap-am.jpg" alt="Son dưỡng có màu tự nhiên" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Son dưỡng có màu tự nhiên</h3>
+                <p class="mo-ta-sp">Bổ sung độ ẩm giúp môi mềm mịn, sắc hồng cam tươi tắn hằng ngày.</p>
+                <p class="gia">165.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Son dưỡng có màu tự nhiên" data-gia="165000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="cham-soc-da" class="mon-noi-bat" aria-labelledby="heading-cham-soc-da">
+        <h2 id="heading-cham-soc-da" class="tieu-de-gach"><span>Chăm sóc da</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/kem-chong-nang.jpg" alt="Kem chống nắng bảo vệ da SPF 50+" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Kem chống nắng bảo vệ da SPF 50+</h3>
+                <p class="mo-ta-sp">Kết cấu mỏng nhẹ, thấm nhanh, hỗ trợ bảo vệ da trước tia UV hằng ngày.</p>
+                <p class="gia">245.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Kem chống nắng bảo vệ da SPF 50+" data-gia="245000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/serum-cap-am.jpg" alt="Serum cấp ẩm phục hồi" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Serum cấp ẩm phục hồi</h3>
+                <p class="mo-ta-sp">Bổ sung độ ẩm dịu nhẹ, giúp da mềm mại và giảm cảm giác khô căng.</p>
+                <p class="gia">210.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Serum cấp ẩm phục hồi" data-gia="210000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="me-va-be" class="mon-noi-bat" aria-labelledby="heading-me-va-be">
+        <h2 id="heading-me-va-be" class="tieu-de-gach"><span>Mẹ và bé</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/sua-tam-em-be.jpg" alt="Sữa tắm gội dịu nhẹ cho bé" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Sữa tắm gội dịu nhẹ cho bé</h3>
+                <p class="mo-ta-sp">Công thức lành tính, không cay mắt, phù hợp cho làn da nhạy cảm của bé.</p>
+                <p class="gia">189.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Sữa tắm gội dịu nhẹ cho bé" data-gia="189000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/sua-tam-em-be.jpg" alt="Kem dưỡng ẩm cho bé" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Kem dưỡng ẩm dịu nhẹ cho bé</h3>
+                <p class="mo-ta-sp">Chiết xuất tự nhiên giúp giữ ẩm và làm dịu vùng da khô cho mẹ và bé.</p>
+                <p class="gia">175.000đ</p>
+                <div class="card-footer">
+                  <button type="button" class="btn btn-outline nut-xem-them nut-them-gio" data-ten="Kem dưỡng ẩm dịu nhẹ cho bé" data-gia="175000">+ Chọn</button>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="gio-hang" class="cau-chuyen" aria-labelledby="heading-gio-hang">
+        <div class="ve-box">
+          <div class="ve-noi-dung">
+            <h2 id="heading-gio-hang">Giỏ hàng</h2>
+            <p class="dong-mo-ta">Các sản phẩm bạn đã chọn sẽ hiển thị tại đây trước khi chuyển sang bước thanh toán.</p>
+            <ul class="danh-sach-gio" id="danh-sach-gio">
+              <li class="gio-trong">Chưa có sản phẩm nào trong giỏ hàng. Hãy bấm <strong>+ Chọn</strong> ở sản phẩm phía trên.</li>
+            </ul>
+            <p class="tong-tien-gio">Tổng tạm tính: <strong id="tong-tien-gio">0đ</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="thanh-toan" class="cau-chuyen" aria-labelledby="heading-thanh-toan">
+        <div class="ve-box">
+          <div class="ve-noi-dung">
+            <h2 id="heading-thanh-toan">Thanh toán</h2>
+            <p class="dong-mo-ta">Nhập thông tin nhận hàng và chọn phương thức thanh toán để hoàn tất đơn.</p>
+
+            <form class="form-uu-dai-bf form-thanh-toan" action="#" method="post">
+              <div class="form-nhom">
+                <label for="tt-hoten">Họ và tên người nhận</label>
+                <input id="tt-hoten" name="hoten" type="text" placeholder="Nhập họ và tên" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="tt-sdt">Số điện thoại</label>
+                <input id="tt-sdt" name="sdt" type="tel" placeholder="Ví dụ: 09xx xxx xxx" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="tt-diachi">Địa chỉ giao hàng</label>
+                <input id="tt-diachi" name="diachi" type="text" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="tt-phuongthuc">Phương thức thanh toán</label>
+                <select id="tt-phuongthuc" name="phuongthuc">
+                  <option value="cod">Thanh toán khi nhận hàng (COD)</option>
+                  <option value="chuyen-khoan">Chuyển khoản ngân hàng</option>
+                  <option value="vi-dien-tu">Ví điện tử</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn">Xác nhận đặt hàng</button>
+              <p class="thong-bao-form" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Điều hướng nhanh điện thoại">
+    <a href="index.html">
+      <span aria-hidden="true">🏠</span>
+      <span>Trang chủ</span>
+    </a>
+    <a href="san-pham.html" class="active" aria-current="page">
+      <span aria-hidden="true">⊞</span>
+      <span>Sản phẩm</span>
+    </a>
+    <a href="service.html">
+      <span aria-hidden="true">💆</span>
+      <span>Dịch vụ</span>
+    </a>
+    <a href="account.html">
+      <span aria-hidden="true">👤</span>
+      <span>Tài khoản</span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HASAKI Beauty &amp; Clinic - Hệ thống mỹ phẩm chính hãng</p>
+      <p>
+        <a href="tel:18006324">1800 6324</a> ·
+        <a href="mailto:hotro@hasaki.example">hotro@hasaki.example</a>
+      </p>
+      <p>© 2026 HASAKI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

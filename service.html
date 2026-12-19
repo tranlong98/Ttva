@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dịch vụ - HASAKI</title>
+  <meta name="description" content="Dịch vụ tại HASAKI Beauty & Clinic: Chăm sóc da, Điều trị chuyên sâu và Đặt lịch hẹn trực tuyến nhanh chóng.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('co-js');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/icons/logo.png" alt="HASAKI - về trang chủ" width="120" height="40">
+      </a>
+
+      <button class="nut-menu" type="button" aria-expanded="false" aria-controls="menu-chinh">
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="an-chu">Mở menu</span>
+      </button>
+
+      <nav class="menu" id="menu-chinh" aria-label="Menu chính">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="black-friday.html">Black Friday</a></li>
+          <li><a href="san-pham.html">Sản phẩm</a></li>
+          <li><a href="service.html" aria-current="page">Dịch vụ</a></li>
+          <li><a href="chinh-sach.html">Chính sách</a></li>
+          <li class="menu-cta"><a href="account.html">Tài khoản</a></li>
+        </ul>
+      </nav>
+
+      <form class="tim-kiem-form" role="search" aria-label="Tìm kiếm">
+        <label for="tim-kiem-sp" class="an-chu">Tìm kiếm sản phẩm</label>
+        <input id="tim-kiem-sp" type="search" placeholder="Tìm kiếm...">
+        <button type="submit" class="nut-tim" aria-label="Tìm kiếm">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <div class="lop-phu" hidden></div>
+
+    <div class="container">
+      <section class="banner-section" aria-labelledby="heading-service">
+        <h1 id="heading-service" class="an-chu">Dịch vụ Chăm sóc &amp; Điều trị HASAKI</h1>
+        <div class="banner-box">
+          <img src="images/hero-hasaki.jpg" alt="Khu chăm sóc và điều trị da tại HASAKI Clinic" width="1200" height="600">
+          <div class="banner-overlay-text">
+            <p>HASAKI Clinic — Chăm sóc, Điều trị chuẩn y khoa &amp; Đặt lịch nhanh</p>
+            <a href="#dat-lich" class="btn">Đặt lịch ngay</a>
+          </div>
+        </div>
+      </section>
+
+      <nav class="thanh-nhanh-sp" aria-label="Chuyển nhanh dịch vụ">
+        <a href="#cham-soc" class="btn btn-outline nut-xem-them">Chăm sóc</a>
+        <a href="#dieu-tri" class="btn btn-outline nut-xem-them">Điều trị</a>
+        <a href="#dat-lich" class="btn btn-outline nut-xem-them">Đặt lịch</a>
+      </nav>
+
+      <section id="cham-soc" class="mon-noi-bat" aria-labelledby="heading-cham-soc">
+        <h2 id="heading-cham-soc" class="tieu-de-gach"><span>Chăm sóc</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/serum-cap-am.jpg" alt="Liệu trình làm sạch sâu và cấp ẩm da" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Chăm sóc da sạch sâu &amp; cấp ẩm</h3>
+                <p class="mo-ta-sp">Làm sạch lỗ chân lông, cân bằng độ ẩm dịu nhẹ cho làn da tươi sáng (60 phút).</p>
+                <p class="gia">299.000đ</p>
+                <div class="card-footer">
+                  <a href="#dat-lich" class="btn btn-outline nut-xem-them nut-chon-dv" data-dichvu="Chăm sóc da sạch sâu & cấp ẩm">Chọn lịch</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/kem-chong-nang.jpg" alt="Chăm sóc phục hồi hàng rào bảo vệ da" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Phục hồi da nhạy cảm dịu nhẹ</h3>
+                <p class="mo-ta-sp">Làm dịu vùng da kích ứng, tăng cường hàng rào ẩm tự nhiên (60 phút).</p>
+                <p class="gia">350.000đ</p>
+                <div class="card-footer">
+                  <a href="#dat-lich" class="btn btn-outline nut-xem-them nut-chon-dv" data-dichvu="Phục hồi da nhạy cảm dịu nhẹ">Chọn lịch</a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="dieu-tri" class="mon-noi-bat" aria-labelledby="heading-dieu-tri">
+        <h2 id="heading-dieu-tri" class="tieu-de-gach"><span>Điều trị</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/serum-cap-am.jpg" alt="Liệu trình điều trị mụn chuẩn y khoa" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Điều trị mụn chuẩn y khoa</h3>
+                <p class="mo-ta-sp">Soi da, lấy nhân mụn vô khuẩn và chiếu ánh sáng giảm viêm hiệu quả (75 phút).</p>
+                <p class="gia">450.000đ</p>
+                <div class="card-footer">
+                  <a href="#dat-lich" class="btn btn-outline nut-xem-them nut-chon-dv" data-dichvu="Điều trị mụn chuẩn y khoa">Chọn lịch</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/kem-chong-nang.jpg" alt="Liệu trình cải thiện thâm sạm và đều màu da" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Điều trị thâm &amp; đều màu da</h3>
+                <p class="mo-ta-sp">Hỗ trợ làm mờ vết thâm sau mụn, cải thiện sắc tố và bề mặt da (75 phút).</p>
+                <p class="gia">550.000đ</p>
+                <div class="card-footer">
+                  <a href="#dat-lich" class="btn btn-outline nut-xem-them nut-chon-dv" data-dichvu="Điều trị thâm & đều màu da">Chọn lịch</a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="dat-lich" class="cau-chuyen" aria-labelledby="heading-dat-lich">
+        <div class="ve-box">
+          <div class="ve-noi-dung">
+            <h2 id="heading-dat-lich">Đặt lịch</h2>
+            <p class="dong-mo-ta">Chọn dịch vụ, khung giờ và chi nhánh phù hợp để được giữ lịch ưu tiên.</p>
+
+            <form class="form-uu-dai-bf form-dat-lich" action="#" method="post">
+              <div class="form-nhom">
+                <label for="dl-hoten">Họ và tên</label>
+                <input id="dl-hoten" name="hoten" type="text" placeholder="Nhập họ và tên" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="dl-sdt">Số điện thoại</label>
+                <input id="dl-sdt" name="sdt" type="tel" placeholder="Ví dụ: 09xx xxx xxx" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="dl-dichvu">Dịch vụ muốn đặt</label>
+                <select id="dl-dichvu" name="dichvu">
+                  <option value="Chăm sóc da sạch sâu & cấp ẩm">Chăm sóc da sạch sâu &amp; cấp ẩm</option>
+                  <option value="Phục hồi da nhạy cảm dịu nhẹ">Phục hồi da nhạy cảm dịu nhẹ</option>
+                  <option value="Điều trị mụn chuẩn y khoa">Điều trị mụn chuẩn y khoa</option>
+                  <option value="Điều trị thâm & đều màu da">Điều trị thâm &amp; đều màu da</option>
+                </select>
+              </div>
+
+              <div class="form-nhom">
+                <label for="dl-ngay">Ngày hẹn</label>
+                <input id="dl-ngay" name="ngay" type="date" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="dl-gio">Khung giờ (08:00 - 21:00)</label>
+                <select id="dl-gio" name="gio">
+                  <option value="09:00">09:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="17:00">17:00</option>
+                  <option value="19:30">19:30</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn">Xác nhận đặt lịch</button>
+              <p class="thong-bao-form" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Điều hướng nhanh điện thoại">
+    <a href="index.html">
+      <span aria-hidden="true">🏠</span>
+      <span>Trang chủ</span>
+    </a>
+    <a href="san-pham.html">
+      <span aria-hidden="true">⊞</span>
+      <span>Sản phẩm</span>
+    </a>
+    <a href="service.html" class="active" aria-current="page">
+      <span aria-hidden="true">💆</span>
+      <span>Dịch vụ</span>
+    </a>
+    <a href="account.html">
+      <span aria-hidden="true">👤</span>
+      <span>Tài khoản</span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HASAKI Beauty &amp; Clinic - Hệ thống mỹ phẩm chính hãng</p>
+      <p>
+        <a href="tel:18006324">1800 6324</a> ·
+        <a href="mailto:hotro@hasaki.example">hotro@hasaki.example</a>
+      </p>
+      <p>© 2026 HASAKI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

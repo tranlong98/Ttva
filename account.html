@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tài khoản - HASAKI</title>
+  <meta name="description" content="Trang tài khoản HASAKI: Đăng nhập, theo dõi Đơn hàng và quản lý danh sách sản phẩm Yêu thích.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('co-js');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/icons/logo.png" alt="HASAKI - về trang chủ" width="120" height="40">
+      </a>
+
+      <button class="nut-menu" type="button" aria-expanded="false" aria-controls="menu-chinh">
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="gach" aria-hidden="true"></span>
+        <span class="an-chu">Mở menu</span>
+      </button>
+
+      <nav class="menu" id="menu-chinh" aria-label="Menu chính">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="black-friday.html">Black Friday</a></li>
+          <li><a href="san-pham.html">Sản phẩm</a></li>
+          <li><a href="service.html">Dịch vụ</a></li>
+          <li><a href="chinh-sach.html">Chính sách</a></li>
+          <li class="menu-cta"><a href="account.html" aria-current="page">Tài khoản</a></li>
+        </ul>
+      </nav>
+
+      <form class="tim-kiem-form" role="search" aria-label="Tìm kiếm">
+        <label for="tim-kiem-sp" class="an-chu">Tìm kiếm sản phẩm</label>
+        <input id="tim-kiem-sp" type="search" placeholder="Tìm kiếm...">
+        <button type="submit" class="nut-tim" aria-label="Tìm kiếm">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <div class="lop-phu" hidden></div>
+
+    <div class="container">
+      <section class="banner-section" aria-labelledby="heading-account">
+        <h1 id="heading-account" class="an-chu">Tài khoản khách hàng HASAKI</h1>
+        <div class="banner-box">
+          <img src="images/hero-hasaki.jpg" alt="Quản lý tài khoản, đơn hàng và sản phẩm yêu thích tại HASAKI" width="1200" height="600">
+          <div class="banner-overlay-text">
+            <p>Tài khoản HASAKI — Đăng nhập, theo dõi Đơn hàng &amp; Yêu thích</p>
+            <a href="#dang-nhap" class="btn">Đăng nhập ngay</a>
+          </div>
+        </div>
+      </section>
+
+      <nav class="thanh-nhanh-sp" aria-label="Chuyển nhanh mục tài khoản">
+        <a href="#dang-nhap" class="btn btn-outline nut-xem-them">Đăng nhập</a>
+        <a href="#don-hang" class="btn btn-outline nut-xem-them">Đơn hàng</a>
+        <a href="#yeu-thich" class="btn btn-outline nut-xem-them">Yêu thích</a>
+      </nav>
+
+      <section id="dang-nhap" class="cau-chuyen" aria-labelledby="heading-dang-nhap">
+        <div class="ve-box">
+          <div class="ve-noi-dung">
+            <h2 id="heading-dang-nhap">Đăng nhập</h2>
+            <p class="dong-mo-ta">
+              Đăng nhập bằng số điện thoại hoặc email để kiểm tra trạng thái đơn hàng và lưu sản phẩm yêu thích.
+            </p>
+
+            <form class="form-uu-dai-bf form-dang-nhap" action="#" method="post">
+              <div class="form-nhom">
+                <label for="dn-taikhoan">Số điện thoại hoặc email</label>
+                <input id="dn-taikhoan" name="taikhoan" type="text" placeholder="Ví dụ: 09xx xxx xxx hoặc email@domain.com" required>
+              </div>
+
+              <div class="form-nhom">
+                <label for="dn-matkhau">Mật khẩu</label>
+                <input id="dn-matkhau" name="matkhau" type="password" placeholder="Nhập mật khẩu" required>
+              </div>
+
+              <button type="submit" class="btn">Đăng nhập</button>
+              <p class="thong-bao-form" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="don-hang" class="cau-chuyen" aria-labelledby="heading-don-hang">
+        <div class="ve-box">
+          <div class="ve-noi-dung">
+            <h2 id="heading-don-hang">Đơn hàng</h2>
+            <p class="dong-mo-ta">Danh sách đơn hàng gần đây và trạng thái xử lý tại HASAKI.</p>
+
+            <ul class="danh-sach-gio">
+              <li>
+                <span>
+                  <strong>#HSK-2026-104</strong> · Kem chống nắng bảo vệ da SPF 50+ (x1)
+                </span>
+                <span class="trang-thai-don">Đang giao</span>
+              </li>
+              <li>
+                <span>
+                  <strong>#HSK-2026-089</strong> · Serum cấp ẩm phục hồi (x1), Sữa tắm gội dịu nhẹ cho bé (x1)
+                </span>
+                <span class="trang-thai-don">Đã giao</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="yeu-thich" class="mon-noi-bat" aria-labelledby="heading-yeu-thich">
+        <h2 id="heading-yeu-thich" class="tieu-de-gach"><span>Yêu thích</span></h2>
+
+        <ul class="menu-grid luoi-san-pham">
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/kem-chong-nang.jpg" alt="Kem chống nắng bảo vệ da SPF 50+" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Kem chống nắng bảo vệ da SPF 50+</h3>
+                <p class="mo-ta-sp">Kết cấu mỏng nhẹ, thấm nhanh, hỗ trợ bảo vệ da trước tia UV hằng ngày.</p>
+                <p class="gia">245.000đ</p>
+                <div class="card-footer">
+                  <a href="san-pham.html#gio-hang" class="btn btn-outline nut-xem-them">+ Chọn</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card the-sp">
+              <div class="the-sp-anh">
+                <img src="images/serum-cap-am.jpg" alt="Serum cấp ẩm phục hồi" width="600" height="450">
+              </div>
+              <div class="the-sp-than">
+                <h3>Serum cấp ẩm phục hồi</h3>
+                <p class="mo-ta-sp">Bổ sung độ ẩm dịu nhẹ, giúp da mềm mại và giảm cảm giác khô căng.</p>
+                <p class="gia">210.000đ</p>
+                <div class="card-footer">
+                  <a href="san-pham.html#gio-hang" class="btn btn-outline nut-xem-them">+ Chọn</a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Điều hướng nhanh điện thoại">
+    <a href="index.html">
+      <span aria-hidden="true">🏠</span>
+      <span>Trang chủ</span>
+    </a>
+    <a href="san-pham.html">
+      <span aria-hidden="true">⊞</span>
+      <span>Sản phẩm</span>
+    </a>
+    <a href="service.html">
+      <span aria-hidden="true">💆</span>
+      <span>Dịch vụ</span>
+    </a>
+    <a href="account.html" class="active" aria-current="page">
+      <span aria-hidden="true">👤</span>
+      <span>Tài khoản</span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HASAKI Beauty &amp; Clinic - Hệ thống mỹ phẩm chính hãng</p>
+      <p>
+        <a href="tel:18006324">1800 6324</a> ·
+        <a href="mailto:hotro@hasaki.example">hotro@hasaki.example</a>
+      </p>
+      <p>© 2026 HASAKI</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
